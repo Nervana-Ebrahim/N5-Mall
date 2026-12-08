@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arcade Games | N5 Mall</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../../assets/css/shared.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <a class="logo" href="../../index.html">N<sup>5</sup> <span>MALL</span></a>
+    <nav aria-label="Main navigation">
+      <a href="../../index.html">Home</a>
+      <a href="../../directory.html" aria-current="page">Directory</a>
+      <a href="../../about.html">About Us</a>
+      <a href="../../contact.html">Contact</a>
+    </nav>
+    <a class="visit" href="../../contact.html">Plan your visit</a>
+  </header>
+  <main class="ent-wrap">
+    <p class="ent-breadcrumb"><a href="../../index.html">Home</a> / <a href="../../directory.html#entertainment">Entertainment</a> / Arcade Games</p>
+    <section class="ent-hero">
+      <div class="ent-hero-copy">
+        <p class="ent-kicker">N5 Mall · Entertainment</p>
+        <h1>Play a little longer.</h1>
+        <p>Challenge your friends, beat your high score and discover classic arcade games.</p>
+        <a class="ent-button" href="#activities">Explore arcade games ↓</a>
+      </div>
+      <div class="ent-art" aria-hidden="true"><svg viewBox="0 0 520 320" xmlns="http://www.w3.org/2000/svg"><rect width="520" height="320" fill="#343847"/><path d="M0 265h520v55H0z" fill="#252a37"/><g transform="translate(45, 42)"><path d="M0 0h106l12 106-13 35 15 89H-10l13-89-12-35z" fill="#766271" stroke="#c5a981" stroke-width="2"/><rect x="8" y="17" width="86" height="20" rx="3" fill="#c5a981"/><rect x="11" y="50" width="80" height="63" rx="5" fill="#232a37"/><path d="M26 86h15v-12h15v12h18v12H26z" fill="#dfd2bb"/><path d="M4 137h98l7 26H-3z" fill="#252a37"/><circle cx="35" cy="149" r="8" fill="#c5a981"/><circle cx="72" cy="150" r="5" fill="#dfd2bb"/><circle cx="86" cy="150" r="5" fill="#dfd2bb"/></g><g transform="translate(205, 25)"><path d="M0 0h106l12 106-13 35 15 89H-10l13-89-12-35z" fill="#566b77" stroke="#c5a981" stroke-width="2"/><rect x="8" y="17" width="86" height="20" rx="3" fill="#c5a981"/><rect x="11" y="50" width="80" height="63" rx="5" fill="#232a37"/><path d="M26 86h15v-12h15v12h18v12H26z" fill="#dfd2bb"/><path d="M4 137h98l7 26H-3z" fill="#252a37"/><circle cx="35" cy="149" r="8" fill="#c5a981"/><circle cx="72" cy="150" r="5" fill="#dfd2bb"/><circle cx="86" cy="150" r="5" fill="#dfd2bb"/></g><g transform="translate(365, 42)"><path d="M0 0h106l12 106-13 35 15 89H-10l13-89-12-35z" fill="#816e58" stroke="#c5a981" stroke-width="2"/><rect x="8" y="17" width="86" height="20" rx="3" fill="#c5a981"/><rect x="11" y="50" width="80" height="63" rx="5" fill="#232a37"/><path d="M26 86h15v-12h15v12h18v12H26z" fill="#dfd2bb"/><path d="M4 137h98l7 26H-3z" fill="#252a37"/><circle cx="35" cy="149" r="8" fill="#c5a981"/><circle cx="72" cy="150" r="5" fill="#dfd2bb"/><circle cx="86" cy="150" r="5" fill="#dfd2bb"/></g></svg></div>
+    </section>
+    <div class="ent-tabs" aria-label="Entertainment sections"><a href="cinema.html">Cinema</a><a href="arcade.html" aria-current="page">Arcade Games</a><a href="bowling.html">Bowling</a></div>
+    <section id="activities">
+      <div class="ent-heading"><h2>Choose your game</h2><p>Sample game prices</p></div>
+      <div class="ent-grid"><article class="ent-card"><div class="ent-poster" style="--poster:#7c5966"><b>Speed Racing</b></div><div class="ent-card-content"><p class="ent-meta">Racing · 1–2 players</p><h3>Speed Racing</h3><p>Race against a friend on the virtual track.</p><span class="ent-price">45 EGP / session</span><button class="ent-button" type="button" data-choice="racing">Select game</button></div></article>
+<article class="ent-card"><div class="ent-poster" style="--poster:#977950"><b>Hoop Challenge</b></div><div class="ent-card-content"><p class="ent-meta">Sports · 1 player</p><h3>Hoop Challenge</h3><p>Score as many baskets as you can before time runs out.</p><span class="ent-price">30 EGP / session</span><button class="ent-button" type="button" data-choice="basketball">Select game</button></div></article>
+<article class="ent-card"><div class="ent-poster" style="--poster:#4d7181"><b>Air Hockey</b></div><div class="ent-card-content"><p class="ent-meta">Classic · 2 players</p><h3>Air Hockey</h3><p>Challenge a friend to a fast-paced match.</p><span class="ent-price">50 EGP / session</span><button class="ent-button" type="button" data-choice="airhockey">Select game</button></div></article></div>
+    </section>
+    <section class="ent-book" id="booking">
+      <h2>Plan your visit</h2>
+      <p>Select your preferred game, time and quantity.</p>
+      <form class="ent-form" id="booking-form">
+        <label>Game<select id="activity"><option value="racing" data-price="45">Speed Racing</option><option value="basketball" data-price="30">Hoop Challenge</option><option value="airhockey" data-price="50">Air Hockey</option></select></label>
+        <label>Time<select id="time"><option>11:00 AM</option><option>1:00 PM</option><option>4:00 PM</option><option>7:00 PM</option><option>9:00 PM</option></select></label>
+        <label>Play sessions<select id="quantity"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+        <div class="ent-form-bottom"><span class="ent-total">Total: <span id="total">0 EGP</span></span><button class="ent-button" type="submit">Confirm selection</button></div>
+      </form>
+      <div class="ent-result" id="result" role="status"></div>
+      <p class="ent-note">Student project demo. Prices and schedules are examples; no payment or real reservation is processed.</p>
+    </section>
+    <div class="ent-info"><div><strong>Location</strong><span>Level 2 · illustrative location</span></div><div><strong>Experience</strong><span>Arcade zone</span></div><div><strong>Mall opening hours</strong><span>Daily, 10 AM – 11 PM</span></div></div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div><a class="logo" href="../../index.html">N<sup>5</sup> <span>MALL</span></a><p>Shopping, dining and entertainment.</p></div>
+      <div><h3>Explore</h3><a href="../../index.html">Home</a><a href="../../directory.html">Mall directory</a><a href="../../about.html">About us</a></div>
+      <div><h3>Visit us</h3><p>Daily, 10 AM – 11 PM</p><a href="../../index.html#visit-info">Visitor information</a><a href="../../contact.html">Contact us</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 N5 Mall · Student project</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>

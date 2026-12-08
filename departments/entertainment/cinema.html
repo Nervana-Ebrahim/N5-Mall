@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinema | N5 Mall</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../../assets/css/shared.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <a class="logo" href="../../index.html">N<sup>5</sup> <span>MALL</span></a>
+    <nav aria-label="Main navigation">
+      <a href="../../index.html">Home</a>
+      <a href="../../directory.html" aria-current="page">Directory</a>
+      <a href="../../about.html">About Us</a>
+      <a href="../../contact.html">Contact</a>
+    </nav>
+    <a class="visit" href="../../contact.html">Plan your visit</a>
+  </header>
+  <main class="ent-wrap">
+    <p class="ent-breadcrumb"><a href="../../index.html">Home</a> / <a href="../../directory.html#entertainment">Entertainment</a> / Cinema</p>
+    <section class="ent-hero">
+      <div class="ent-hero-copy">
+        <p class="ent-kicker">N5 Mall · Entertainment</p>
+        <h1>The big screen awaits.</h1>
+        <p>Take a seat, grab your popcorn and enjoy a movie at N5 Mall.</p>
+        <a class="ent-button" href="#activities">Explore cinema ↓</a>
+      </div>
+      <div class="ent-art" aria-hidden="true"><svg viewBox="0 0 520 320" xmlns="http://www.w3.org/2000/svg"><rect width="520" height="320" fill="#353847"/><rect x="69" y="29" width="382" height="165" rx="5" fill="#b3a597"/><rect x="82" y="42" width="356" height="138" rx="2" fill="#e2d5c4"/><path d="M220 75l95 36-95 36z" fill="#6b6570"/><path d="M0 210h520v110H0z" fill="#262a37"/><g fill="#855d65" stroke="#a87d82" stroke-width="2"><rect x="22" y="210" width="52" height="31" rx="9"/><path d="M27 240h42v12h-42z"/><rect x="92" y="210" width="52" height="31" rx="9"/><path d="M97 240h42v12h-42z"/><rect x="162" y="210" width="52" height="31" rx="9"/><path d="M167 240h42v12h-42z"/><rect x="232" y="210" width="52" height="31" rx="9"/><path d="M237 240h42v12h-42z"/><rect x="302" y="210" width="52" height="31" rx="9"/><path d="M307 240h42v12h-42z"/><rect x="372" y="210" width="52" height="31" rx="9"/><path d="M377 240h42v12h-42z"/><rect x="442" y="210" width="52" height="31" rx="9"/><path d="M447 240h42v12h-42z"/><rect x="22" y="262" width="52" height="31" rx="9"/><path d="M27 292h42v12h-42z"/><rect x="92" y="262" width="52" height="31" rx="9"/><path d="M97 292h42v12h-42z"/><rect x="162" y="262" width="52" height="31" rx="9"/><path d="M167 292h42v12h-42z"/><rect x="232" y="262" width="52" height="31" rx="9"/><path d="M237 292h42v12h-42z"/><rect x="302" y="262" width="52" height="31" rx="9"/><path d="M307 292h42v12h-42z"/><rect x="372" y="262" width="52" height="31" rx="9"/><path d="M377 292h42v12h-42z"/><rect x="442" y="262" width="52" height="31" rx="9"/><path d="M447 292h42v12h-42z"/></g></svg></div>
+    </section>
+    <div class="ent-tabs" aria-label="Entertainment sections"><a href="cinema.html" aria-current="page">Cinema</a><a href="arcade.html">Arcade Games</a><a href="bowling.html">Bowling</a></div>
+    <section id="activities">
+      <div class="ent-heading"><h2>Now showing</h2><p>Sample movie listings</p></div>
+      <div class="ent-grid"><article class="ent-card"><div class="ent-poster" style="--poster:#756371"><b>Midnight Train</b></div><div class="ent-card-content"><p class="ent-meta">Thriller · 110 min</p><h3>Midnight Train</h3><p>A mysterious journey through the night.</p><span class="ent-price">120 EGP / ticket</span><button class="ent-button" type="button" data-choice="midnight">Select movie</button></div></article>
+<article class="ent-card"><div class="ent-poster" style="--poster:#9b8068"><b>One Last Summer</b></div><div class="ent-card-content"><p class="ent-meta">Drama · 95 min</p><h3>One Last Summer</h3><p>A warm story of friendship and new beginnings.</p><span class="ent-price">100 EGP / ticket</span><button class="ent-button" type="button" data-choice="summer">Select movie</button></div></article>
+<article class="ent-card"><div class="ent-poster" style="--poster:#536a80"><b>Beyond the Stars</b></div><div class="ent-card-content"><p class="ent-meta">Adventure · 125 min</p><h3>Beyond the Stars</h3><p>An unforgettable adventure beyond our world.</p><span class="ent-price">140 EGP / ticket</span><button class="ent-button" type="button" data-choice="beyond">Select movie</button></div></article></div>
+    </section>
+    <section class="ent-book" id="booking">
+      <h2>Plan your visit</h2>
+      <p>Select your preferred movie, time and quantity.</p>
+      <form class="ent-form" id="booking-form">
+        <label>Movie<select id="activity"><option value="midnight" data-price="120">Midnight Train</option><option value="summer" data-price="100">One Last Summer</option><option value="beyond" data-price="140">Beyond the Stars</option></select></label>
+        <label>Time<select id="time"><option>12:00 PM</option><option>3:00 PM</option><option>6:00 PM</option><option>9:00 PM</option></select></label>
+        <label>Tickets<select id="quantity"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+        <div class="ent-form-bottom"><span class="ent-total">Total: <span id="total">0 EGP</span></span><button class="ent-button" type="submit">Confirm selection</button></div>
+      </form>
+      <div class="ent-result" id="result" role="status"></div>
+      <p class="ent-note">Student project demo. Prices and schedules are examples; no payment or real reservation is processed.</p>
+    </section>
+    <div class="ent-info"><div><strong>Location</strong><span>Level 2 · illustrative location</span></div><div><strong>Experience</strong><span>Movie theatre</span></div><div><strong>Mall opening hours</strong><span>Daily, 10 AM – 11 PM</span></div></div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div><a class="logo" href="../../index.html">N<sup>5</sup> <span>MALL</span></a><p>Shopping, dining and entertainment.</p></div>
+      <div><h3>Explore</h3><a href="../../index.html">Home</a><a href="../../directory.html">Mall directory</a><a href="../../about.html">About us</a></div>
+      <div><h3>Visit us</h3><p>Daily, 10 AM – 11 PM</p><a href="../../index.html#visit-info">Visitor information</a><a href="../../contact.html">Contact us</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 N5 Mall · Student project</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
