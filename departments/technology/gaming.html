@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>N5 Mall | Gaming & Accessories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body data-page="gaming">
+  <header class="site-header">
+    <a class="logo" href="mobile.html">N<span>5</span> <small>MALL</small></a>
+    <nav class="main-nav">
+      <a href="mobile.html">Mobile Phones</a>
+      <a href="computers.html">Computers</a>
+      <a href="gaming.html" class="active">Gaming</a>
+      <a href="../../index.html">Home</a>
+
+    </nav>
+    <a class="cart-link" href="#products">Cart <span id="cart-count">0</span></a>
+  </header>
+
+  <main>
+    <section class="hero gaming-hero">
+      <div class="hero-copy">
+        <span class="eyebrow">N5 MALL / TECHNOLOGY</span>
+        <h1>Enter the game.<br><em>Own the moment.</em></h1>
+        <p>Level up your setup with gaming gear designed for precision, comfort and immersive play.</p>
+        <a class="primary-btn" href="#products">Explore Gaming Gear <span>↗</span></a>
+        <div class="hero-note"><strong>03</strong><span>GAMING COLLECTION</span></div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=1100" alt="Gaming setup">
+        <div class="floating-card"><span>Ready. Set. Play.</span><strong>Gear up for<br>your next win.</strong></div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span class="benefit-icon">⌁</span><strong>Precision Control</strong><small>Stay in every moment</small></div>
+      <div><span class="benefit-icon">♫</span><strong>Immersive Sound</strong><small>Hear every detail</small></div>
+      <div><span class="benefit-icon">✦</span><strong>Play in Comfort</strong><small>Designed for long sessions</small></div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading">
+        <div><span class="eyebrow">BUILD YOUR BATTLE STATION</span><h2>Gaming <em>Essentials</em></h2></div>
+        <p>Find the gear that brings your gaming experience to the next level.</p>
+      </div>
+      <div class="toolbar">
+        <div class="filters" id="category-filters">
+          <button class="filter-btn active" data-filter="all">All Gear</button>
+          <button class="filter-btn" data-filter="Keyboards">Keyboards</button>
+          <button class="filter-btn" data-filter="Headsets">Headsets</button>
+          <button class="filter-btn" data-filter="Mice">Mice</button>
+          <button class="filter-btn" data-filter="Controllers">Controllers</button>
+        </div>
+        <input class="search-box" id="product-search" type="search" placeholder="Search gaming gear...">
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="promo-banner">
+      <div><span class="eyebrow">YOUR SETUP. YOUR RULES.</span><h2>Make every move count.</h2><p>Discover accessories built around your play style.</p></div>
+      <a href="mobile.html" class="light-btn">Explore Phones ↗</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><a class="logo footer-logo" href="mobile.html">N<span>5</span> <small>MALL</small></a><p>Shopping, dining and entertainment.</p></div>
+    <div class="footer-links"><strong>Explore</strong><a href="mobile.html">Mobile Phones</a><a href="computers.html">Computers</a><a href="gaming.html">Gaming & Accessories</a></div>
+    <div class="copyright">© 2026 N5 Mall · Student Project</div>
+  </footer>
+  <script src="script.js" defer></script>
+
+</body>
+</html>
