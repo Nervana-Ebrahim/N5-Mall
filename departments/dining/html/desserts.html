@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Treat yourself to delicious desserts, freshly baked treats and creamy delights. There is always room for something sweet.">
+  <title>Desserts | Mall Directory</title>
+  <link rel="stylesheet" href="../css/desserts.css">
+</head>
+<body data-page="desserts">
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="logo" href="#">MALL<span>WAY</span></a>
+      <div class="nav-links">
+        <a href="../../../index.html">Home</a>
+        <a href="../../../directory.html">Mall Directory</a>
+        <a class="" href="restaurants.html">Restaurants</a>
+        <a class="" href="cafes.html">Cafés</a>
+        <a class="active" href="desserts.html">Desserts</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <p class="eyebrow">A LITTLE SOMETHING SWEET</p>
+      <h1>Desserts</h1>
+      <p class="description">Treat yourself to delicious desserts, freshly baked treats and creamy delights. There is always room for something sweet.</p>
+      <div class="breadcrumb"><a href="#">Home</a> &nbsp;›&nbsp; <a href="#">Mall Directory</a> &nbsp;›&nbsp; Desserts</div>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="section-head">
+      <div><h2>Explore Desserts</h2><p>From cakes to ice cream, discover a sweet treat for every craving.</p></div>
+      <div class="count"><span id="resultCount">6</span> places</div>
+    </div>
+
+    <div class="toolbar">
+      <input class="search" id="searchInput" type="search" placeholder="Search desserts..." aria-label="Search desserts">
+      <select class="sort" id="sortSelect" aria-label="Sort places">
+        <option value="featured">Sort: Featured</option>
+        <option value="rating">Highest rated</option>
+        <option value="name">Name: A to Z</option>
+      </select>
+    </div>
+
+    <div class="filters"><button class="filter active" data-filter="all">All</button>
+<button class="filter" data-filter="Cakes">Cakes</button>
+<button class="filter" data-filter="Ice Cream">Ice Cream</button>
+<button class="filter" data-filter="Donuts">Donuts</button>
+<button class="filter" data-filter="Bakery">Bakery</button></div>
+    <div class="grid" id="itemsContainer"></div>
+  </main>
+
+  <section class="container">
+    <div class="promo">
+      <div><p class="eyebrow">MAKE YOUR VISIT SPECIAL</p><h2>Good moments start here.</h2><p>Explore more places and enjoy everything the mall has to offer.</p></div>
+      <a href="#">Plan Your Visit &nbsp; →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#">MALL<span>WAY</span></a>
+      <span>Discover. Shop. Enjoy.</span>
+      <span>© 2026 MallWay. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="detailsModal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close">&times;</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="../js/desserts.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore a variety of restaurants, from quick bites to memorable meals. Find the perfect place for your next dining experience.">
+  <title>Restaurants | Mall Directory</title>
+  <link rel="stylesheet" href="../css/restaurants.css">
+</head>
+<body data-page="restaurants">
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="logo" href="#">MALL<span>WAY</span></a>
+      <div class="nav-links">
+        <a href="../../../index.html">Home</a>
+        <a href="../../../directory.html">Mall Directory</a>
+        <a class="active" href="restaurants.html">Restaurants</a>
+        <a class="" href="cafes.html">Cafés</a>
+        <a class="" href="desserts.html">Desserts</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <p class="eyebrow">GOOD FOOD, GREAT MOMENTS</p>
+      <h1>Restaurants</h1>
+      <p class="description">Explore a variety of restaurants, from quick bites to memorable meals. Find the perfect place for your next dining experience.</p>
+      <div class="breadcrumb"><a href="#">Home</a> &nbsp;›&nbsp; <a href="#">Mall Directory</a> &nbsp;›&nbsp; Restaurants</div>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="section-head">
+      <div><h2>Explore Restaurants</h2><p>Discover different cuisines and find your favorite table.</p></div>
+      <div class="count"><span id="resultCount">6</span> places</div>
+    </div>
+
+    <div class="toolbar">
+      <input class="search" id="searchInput" type="search" placeholder="Search restaurants..." aria-label="Search restaurants">
+      <select class="sort" id="sortSelect" aria-label="Sort places">
+        <option value="featured">Sort: Featured</option>
+        <option value="rating">Highest rated</option>
+        <option value="name">Name: A to Z</option>
+      </select>
+    </div>
+
+    <div class="filters"><button class="filter active" data-filter="all">All</button>
+<button class="filter" data-filter="Italian">Italian</button>
+<button class="filter" data-filter="American">American</button>
+<button class="filter" data-filter="Asian">Asian</button>
+<button class="filter" data-filter="Oriental">Oriental</button></div>
+    <div class="grid" id="itemsContainer"></div>
+  </main>
+
+  <section class="container">
+    <div class="promo">
+      <div><p class="eyebrow">MAKE YOUR VISIT SPECIAL</p><h2>Good moments start here.</h2><p>Explore more places and enjoy everything the mall has to offer.</p></div>
+      <a href="#">Plan Your Visit &nbsp; →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#">MALL<span>WAY</span></a>
+      <span>Discover. Shop. Enjoy.</span>
+      <span>© 2026 MallWay. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="detailsModal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close">&times;</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="../js/restaurants.js"></script>
+</body>
+</html>
