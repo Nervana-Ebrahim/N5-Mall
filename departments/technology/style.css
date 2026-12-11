@@ -582,6 +582,126 @@ a{
             font-size:9px;
         }
     }
+/* Modal Overlay */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 20, 55, 0.75);
+    backdrop-filter: blur(5px);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 9999;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+/* Modal Card */
+.modal {
+    width: 750px;
+    max-width: 100%;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0,0,0,.3);
+    animation: showModal .3s ease;
+}
+
+@keyframes showModal {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-img {
+    background: #f1f4fc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.modal-img img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+}
+
+.modal-content {
+    padding: 45px 30px;
+}
+
+.modal-content h2 {
+    color: #101b49;
+    margin: 15px 0;
+}
+
+.modal-content p {
+    color: #777;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+.modal-content h3 {
+    color: #29459b;
+    font-size: 25px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    border: none;
+    background: #eee;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    font-size: 23px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+#modalCart {
+    background: #101b49;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+#modalCart:hover {
+    background: #29459b;
+}
+
+@media(max-width: 650px) {
+    .modal {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+
+    .modal-img img {
+        height: 190px;
+    }
+
+    .modal-content {
+        padding: 25px;
+    }
+}
 @media(max-width:380px){
     .product-grid{
         grid-template-columns:1fr;
