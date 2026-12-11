@@ -71,8 +71,35 @@
     <div><a class="logo footer-logo" href="mobile.html">N<span>5</span> <small>MALL</small></a><p>Shopping, dining and entertainment.</p></div>
     <div class="footer-links"><strong>Explore</strong><a href="mobile.html">Mobile Phones</a><a href="computers.html">Computers</a><a href="gaming.html">Gaming & Accessories</a></div>
     <div class="copyright">© 2026 N5 Mall · Student Project</div>
-  <script src="script.js" defer></script>
-
   </footer>
+    
+<div class="modal-overlay" id="productModal">
+    <div class="modal">
+        <button class="close-btn" id="closeModal">&times;</button>
+
+        <div class="modal-img">
+            <img id="modalImage" src="" alt="Product">
+        </div>
+
+        <div class="modal-content">
+            <span class="category" id="modalCategory"></span>
+
+            <h2 id="modalName">Product Name</h2>
+
+            <div class="rating">★★★★★
+                <span id="modalRating"></span>
+            </div>
+
+            <p id="modalDescription"></p>
+
+            <h3 id="modalPrice"></h3>
+
+            <button id="modalCart">Add To Cart</button>
+        </div>
+    </div>
+</div>
+  
+  <script src="script.js" defer></script>
+  
 </body>
 </html>
