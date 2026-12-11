@@ -1,10 +1,10 @@
 const catalog = {
   mobile: [
     {name:"iPhone 16 Pro",category:"Apple",price:52999,old:56999,rating:"4.9",badge:"BEST SELLER",image:"https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=600",desc:"Advanced camera system, premium design and powerful performance."},
-    {name:"Galaxy S25 Ultra",category:"Samsung",price:59999,old:64999,rating:"4.9",badge:"NEW",image:"https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600",desc:"A brilliant display and powerful tools for productivity."},
-    {name:"Xiaomi 14",category:"Xiaomi",price:28999,old:31999,rating:"4.7",badge:"POPULAR",image:"https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600",desc:"A stylish smartphone built for speed and everyday use."},
-    {name:"iPhone 15",category:"Apple",price:39999,old:42999,rating:"4.8",badge:"SPECIAL PRICE",image:"https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600",desc:"A balanced combination of performance, camera and design."},
-    {name:"Galaxy A55",category:"Samsung",price:18999,old:20999,rating:"4.6",badge:"GREAT VALUE",image:"https://images.unsplash.com/photo-1592750475338-74b7b210f6b4?w=600",desc:"A dependable phone with a vivid display and versatile camera."},
+    {name:"Galaxy S25 Ultra",category:"Samsung",price:59999,old:64999,rating:"4.9",badge:"NEW",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG0uHFyCIw564SxsKCKmpf94sHR1ESaVSTwZvpJpMb0w&s=10",desc:"A brilliant display and powerful tools for productivity."},
+    {name:"Xiaomi 14",category:"Xiaomi",price:28999,old:31999,rating:"4.7",badge:"POPULAR",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9-hLD-2R1e2r3BYMU327zPMwZDFaS3h06S8ly322sRxUjOQaV4KH23ww&s=10",desc:"A stylish smartphone built for speed and everyday use."},
+    {name:"iPhone 15",category:"Apple",price:39999,old:42999,rating:"4.8",badge:"SPECIAL PRICE",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiAIjQEhaBVSwycpxNHCVUDkuxWpqMUCes44EHM0ug3g&s=10",desc:"A balanced combination of performance, camera and design."},
+    {name:"Galaxy A55",category:"Samsung",price:18999,old:20999,rating:"4.6",badge:"GREAT VALUE",image:"https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTLiWk8WEgslEufKk-y-vHPlg4OIHmA-_FzfF7xJqW1Dx_yS78ffjL1f--Oma7c31ya03_xCdT1fNYZVLgh7oTEw_oddDJFJnX749LuQQJIN15hirfBuxlQDTm9&usqp=CAc",desc:"A dependable phone with a vivid display and versatile camera."},
     {name:"Redmi Note 13",category:"Xiaomi",price:11999,old:13999,rating:"4.5",badge:"VALUE PICK",image:"https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600",desc:"Everyday features and a clean modern design."},
     {name:"iPhone 14",category:"Apple",price:32999,old:35999,rating:"4.7",badge:"SMART CHOICE",image:"https://images.unsplash.com/photo-1678685888221-cda773a3dcdb?w=600",desc:"A sleek phone for photos, communication and daily tasks."},
     {name:"Galaxy Z Flip",category:"Samsung",price:42999,old:46999,rating:"4.7",badge:"FOLDABLE",image:"https://images.unsplash.com/photo-1632633173522-3e7b3e2a0b2b?w=600",desc:"A compact foldable design with a distinctive style."},
@@ -30,12 +30,13 @@ const catalog = {
     {name:"Wireless Controller",category:"Controllers",price:3899,old:4499,rating:"4.8",badge:"POPULAR",image:"https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=600",desc:"Responsive controls for a smooth and comfortable gaming session."},
     {name:"Gaming Setup",category:"Accessories",price:12999,old:14999,rating:"4.7",badge:"SETUP INSPIRATION",image:"https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=600",desc:"A stylish gaming setup to inspire your next upgrade."},
     {name:"Gaming Headphones",category:"Headsets",price:3199,old:3699,rating:"4.6",badge:"GREAT VALUE",image:"https://images.unsplash.com/photo-1599669454699-248893623440?w=600",desc:"Clear sound and a comfortable fit for everyday play."},
-     {name:"Compact RGB Keyboard",category:"Keyboards",price:3799,old:4299,rating:"4.7",badge:"COMPACT DESIGN",image:"https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600",desc:"A compact keyboard designed for a clean gaming desk."},
+    {name:"Compact RGB Keyboard",category:"Keyboards",price:3799,old:4299,rating:"4.7",badge:"COMPACT DESIGN",image:"https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600",desc:"A compact keyboard designed for a clean gaming desk."},
     {name:"Ergonomic Gaming Mouse",category:"Mice",price:2799,old:3299,rating:"4.8",badge:"ERGONOMIC",image:"https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=600",desc:"Comfortable shape and responsive control for long sessions."},
     {name:"Pro Wireless Controller",category:"Controllers",price:4499,old:4999,rating:"4.8",badge:"PRO CONTROL",image:"https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=600",desc:"Wireless freedom and responsive buttons for your favorite games."},
     {name:"Over-ear Gaming Headset",category:"Headsets",price:4999,old:5599,rating:"4.7",badge:"CLEAR AUDIO",image:"https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600",desc:"Comfortable over-ear design for immersive game audio."}
   ]
 };
+
 
 const page = document.body.dataset.page || "mobile";
 const grid = document.getElementById("product-grid");
