@@ -106,3 +106,62 @@ filterButtons.forEach(button => {
 
 searchInput.addEventListener("input", renderProducts);
 renderProducts();
+const modal = document.getElementById("productModal");
+
+const modalImage = document.getElementById("modalImage");
+const modalName = document.getElementById("modalName");
+const modalCategory = document.getElementById("modalCategory");
+const modalRating = document.getElementById("modalRating");
+const modalDescription = document.getElementById("modalDescription");
+const modalPrice = document.getElementById("modalPrice");
+
+const closeModal = document.getElementById("closeModal");
+
+// Open Modal
+document.querySelectorAll(".product-card").forEach(card => {
+
+    card.addEventListener("click", function() {
+
+        const image = this.querySelector("img");
+        const name = this.querySelector("h3");
+        const category = this.querySelector(".product-category");
+        const rating = this.querySelector(".rating span");
+        const price = this.querySelector(".price");
+
+        modalImage.src = image.src;
+        modalName.textContent = name.textContent;
+        modalCategory.textContent = category.textContent;
+        modalRating.textContent = rating ? rating.textContent : "";
+        modalPrice.textContent = price.textContent;
+
+        // لو عندك وصف داخل الكارد
+        const description = this.querySelector(".description");
+
+        modalDescription.textContent = description
+            ? description.textContent
+            : "Discover more details about this amazing product.";
+
+        modal.classList.add("active");
+
+    });
+
+});
+
+// Close Modal
+closeModal.addEventListener("click", function() {
+    modal.classList.remove("active");
+});
+
+// Close when clicking outside
+modal.addEventListener("click", function(e) {
+    if (e.target === modal) {
+        modal.classList.remove("active");
+    }
+});
+
+// Close with Escape
+document.addEventListener("keydown", function(e) {
+    if (e.key === "Escape") {
+        modal.classList.remove("active");
+    }
+});
