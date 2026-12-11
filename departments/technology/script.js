@@ -150,6 +150,8 @@ document.querySelectorAll(".product-card").forEach(card => {
 // Close Modal
 closeModal.addEventListener("click", function() {
     modal.classList.remove("active");
+        cartCount++;
+
 });
 
 // Close when clicking outside
