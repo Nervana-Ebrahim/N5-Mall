@@ -300,7 +300,7 @@ a{
     box-shadow:0 18px 38px #17295714;
 }
 .product-image{
-    height:205px;
+   /* height:205px;*/
     background:#f5f7fc;
     display:grid;
     place-items:center;
